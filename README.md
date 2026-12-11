@@ -116,17 +116,7 @@ The checkpoint uses **R torch serialization**. Load it through R torch rather th
 
 The analysis requires internet access for GEO, multiMiR, and Ensembl. The cell-type assignments retain the original cluster mapping and should be reviewed against marker expression when changing the sample set or software versions. Database updates, model sampling, and the absence of a frozen original analysis environment can change rerun values relative to the archived outputs.
 
-## Research background
-
-This project was conducted from **June through August 2025** through the [Harvard Undergraduate OpenBio Laboratory Student Research Institute](https://soco.college.harvard.edu/00003/2025/), under Alison Ke's mentorship. Leon Du developed the single-cell analysis, investigated the candidate transition, implemented the variational autoencoder, and assembled the candidate-quality and ranking workflow.
-
-The research was **accepted for presentation at the IEEE MIT Undergraduate Research Technology Conference**, and Leon was invited to present the work as a high school sophomore.
-
-Research poster title: *Transcriptomic Evidence of a Novel Vascular-Epidermal Cell-State Transition in Atopic Dermatitis Guides Discovery of Endogenous and Deep Learning-Designed microRNA Regulators for RNA-Based Therapy*.
-
 ## References
 
 - [GSE147424: single-cell transcriptome analysis of human skin](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147424)
 - [Original dataset publication, PMID 32035984](https://pubmed.ncbi.nlm.nih.gov/32035984/)
-- [Harvard Undergraduate OpenBio Laboratory: 2025 cohort](https://soco.college.harvard.edu/00003/2025/)
-- [IEEE MIT Undergraduate Research Technology Conference](https://urtc.mit.edu/)
