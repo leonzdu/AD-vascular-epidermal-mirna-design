@@ -1,16 +1,10 @@
 # Single-cell analysis and miRNA design for atopic dermatitis
 
-An investigation of a potential vascular–epidermal cell-state transition in atopic dermatitis, combining single-cell transcriptomics, trajectory inference, and generative deep learning to identify endogenous regulators and design synthetic microRNA candidates.
+This is the official repository for the research project “Transcriptomic Evidence of a Novel Vascular-Epidermal Cell-State Transition in Atopic Dermatitis Guides Discovery of Endogenous and Deep Learning-Designed microRNA Regulators for RNA-Based Therapy” by Leon Du and Alison Ke, accepted for presentation at the IEEE MIT Undergraduate Research Technology Conference (URTC).
 
-**Accepted for presentation at the IEEE MIT Undergraduate Research Technology Conference (URTC), with an invitation to present as a high school sophomore.**
+The project investigates a potential endothelial-to-keratinocyte cell-state transition in atopic dermatitis using approximately 40,000 skin cells. Its workflow resolves nine cell categories, identifies candidate endogenous regulators, and uses a variational autoencoder configured to sample 20,000 synthetic miRNA precursors. The archived results include 27,781 gene-by-cell-type differential-expression results and 20 ranked miRNA candidates, prioritized using predicted structural stability and UTR seed matches.
 
-**Leon Du · Research Student · June–August 2025**
-
-**Harvard Undergraduate OpenBio Laboratory, Student Research Institute**
-
-Mentored by **Alison Ke**, Department of Computational Biology, Cornell University.
-
-Selected as one of **118 research students from more than 2,000 applicants worldwide** for the OpenBio Student Research Institute.
+The repository includes the single-cell analysis and miRNA-design scripts, human precursor training sequences, an R torch model checkpoint, differential-expression results, ranked candidate sequences, and the UMAP, pseudotime, and heatmap figures from the research poster.
 
 ## Overview
 
@@ -54,7 +48,7 @@ The archived export contains **20 distinct mature candidate sequences**. Represe
 | `CGGGCUGGCGGGGCGCCCCG` | −105.1 | 272 |
 | `GCCCUCCCCCGGGGGGCGCC` | −102.6 | 265 |
 
-The supplied human precursor FASTA contains **514 records**. UTR-match counts measure sequence-based predictions in the archived target collection; they are not counts of experimentally confirmed targets or necessarily distinct genes. The work identifies candidates for follow-up rather than demonstrating therapeutic efficacy. Establishing a biological lineage transition and testing candidate processing, specificity, and activity require experimental validation.
+The supplied human precursor FASTA contains **514 records**. UTR-match counts measure sequence-based predictions in the archived target collection. Testing candidate processing, specificity, and activity requires experimental validation.
 
 ## Repository
 
@@ -113,8 +107,6 @@ Rscript mirna.R --train
 ```
 
 The checkpoint uses **R torch serialization**. Load it through R torch rather than Python's `torch.load`.
-
-The analysis requires internet access for GEO, multiMiR, and Ensembl. The cell-type assignments retain the original cluster mapping and should be reviewed against marker expression when changing the sample set or software versions. Database updates, model sampling, and the absence of a frozen original analysis environment can change rerun values relative to the archived outputs.
 
 ## References
 
