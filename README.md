@@ -1,4 +1,4 @@
-# Single-cell analysis and miRNA design for atopic dermatitis
+# Endothelial–Keratinocyte Transition Analysis and VAE-Based microRNA Design in Atopic Dermatitis
 
 This is the official repository for the paper “Transcriptomic Evidence of a Novel Vascular-Epidermal Cell-State Transition in Atopic Dermatitis Guides Discovery of Endogenous and Deep Learning-Designed microRNA Regulators for RNA-Based Therapy” by Leon Du and Alison Ke, accepted for presentation at the IEEE MIT Undergraduate Research Technology Conference (URTC).
 
